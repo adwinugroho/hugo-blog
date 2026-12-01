@@ -89,8 +89,8 @@ So, please, start with a monolith. Thank you!
 
 ### References
 
-[^1] MICROSERVICES VS. MONOLITHIC ARCHITECTURES THE DIFFERENTIAL STRUCTURE BETWEEN TWO ARCHITECTURES. Nada Salaheddin ELGHERIANI, Nuredin Ali Salem AHMED. MINAR, International Journal of Applied Sciences and Technology 2022.
+[^1]: MICROSERVICES VS. MONOLITHIC ARCHITECTURES THE DIFFERENTIAL STRUCTURE BETWEEN TWO ARCHITECTURES. Nada Salaheddin ELGHERIANI, Nuredin Ali Salem AHMED. MINAR, International Journal of Applied Sciences and Technology 2022.
 
-[^2] Building Microservices: Designing Fine-Grained Systems (Second Edition). Sam Newman, O'Reilly.
+[^2]: Building Microservices: Designing Fine-Grained Systems (Second Edition). Sam Newman, O'Reilly.
 
-[^3] MICROSERVICES ARCHITECTURE: A BETTER OPTION OVER MONOLITHIC ARCHITECTURE. Lawal Moshood O., Ileladewa Adeoye A., Lawal Habibu O., Lawal Balkis A. International Conference of Sciences, Engineering & Environmental Technology (ICONSEET), 5(19): 148–156, 2020.
+[^3]: MICROSERVICES ARCHITECTURE: A BETTER OPTION OVER MONOLITHIC ARCHITECTURE. Lawal Moshood O., Ileladewa Adeoye A., Lawal Habibu O., Lawal Balkis A. International Conference of Sciences, Engineering & Environmental Technology (ICONSEET), 5(19): 148–156, 2020.
