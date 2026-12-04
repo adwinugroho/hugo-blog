@@ -27,7 +27,7 @@ Your customer service team might not even know that customer A and customer B bo
 
 Maybe, as a business owner, you have one bank account where all the payments eventually go, but you still have no idea which channel brings you the most benefits. You still have no idea how to synchronize your stock or shipping information across all those channels. Oh, you got it right! You'll probably find out at the end of the month from the marketing team, right? But you're still not leveraging your business effectively because you have to manage all of that manually.
 
-![Omnichannel concept](/image/content/article/what-i-learned-about-omnichannel-as-a-backend-engineer/image-1-omnichannel.jpeg)
+![Omnichannel concept](/image/content/article/what-i-learned-about-omnichannel-as-a-backend-engineer/image-2-omnichannel.jpeg)
 
 Unlike multichannel, omnichannel takes the concept I mentioned in the first paragraph a step further. The channels are integrated into a connected ecosystem. For example, at my previous workplace, I worked at **Jubelio**, a SaaS omnichannel platform that integrated various e-commerce platforms with several integrated products to support its core omnichannel system.
 
