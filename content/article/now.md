@@ -12,7 +12,7 @@ toc: false
 author: "adwin"
 ---
 
-Software Engineer with 5+ years of experience, I have focused on developing scalable microservices with Google Language (GoLang). I am eager to solve real-life problems, enjoy researching, and improved with new technologies.
+Software Engineer with 6+ years of experience, I have focused on developing scalable microservices with Google Language (GoLang). I am eager to solve real-life problems, enjoy researching, and improved with new technologies.
 
 ### 2026
 #### Bank BRI (PT Indocyber Global Teknologi (IGLO))
@@ -25,7 +25,7 @@ Software Engineer with 5+ years of experience, I have focused on developing scal
 ### 2026
 #### Jubelio (PT Guardia Teknologi Indonesia)
 - Working on Jubelio Chat as a Backend Engineer using Golang.
-- Migrate from Supabase to Redis Server Side Events for real-time messaging.
+- Migrate from Supabase to Redis Server-Sent Events for real-time messaging.
 - Integrated Jubelio Chat with Sentiment and auto reply AI and multiple marketplace messaging platforms, including Shopee, Lazada, and TikTok Shop.
 
 ### 2025
