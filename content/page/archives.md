@@ -5,6 +5,7 @@ draft: false
 ---
 
 **What I Learned**
+* [My Journey Into Omnichannel as a Backend Engineer](https://blog.cryppy.id/article/what-i-learned-about-omnichannel-as-a-backend-engineer/)
 * [Please Let's Start with a Monolith. Thank You](https://blog.cryppy.id/article/what-i-learned-please-lets-start-with-a-monolith-thank-you/)
 * [How a Small `search_path` Setting Can Break Your Multi-Schema Database](https://blog.cryppy.id/article/what-i-learned-psql-search-path-a-small-setting-that-can-break-your-multischema-database/)
 * [Redis Keyspace Notification](https://blog.cryppy.id/article/what-i-learned-redis-keyspace-notification/)
