@@ -17,7 +17,7 @@ For example, imagine you have an online store and want to sell your products on 
 
 Don't get me wrong. I'm just telling you about omnichannel in e-commerce. That doesn't mean omnichannel doesn't exist in other fields. Of course, implementing omnichannel in other industries is possible because the main purpose of omnichannel is to integrate online and offline channels to provide a seamless customer experience. In this case, channels are the different touchpoints of your business, whether it's retail, F&B, banking, or even tech companies [^2].
 
-![Multichannel concept](/image/content/article/what-i-learned-about-omnichannel-as-a-backend-engineer/image-1-multichannel.png)
+![Multichannel concept](/image/content/article/what-i-learned-about-omnichannel-as-a-backend-engineer/image-1-multichannel.jpeg)
 
 The key is `integration`. Why? Because there's another concept called multichannel.
 
@@ -27,7 +27,7 @@ Your customer service team might not even know that customer A and customer B bo
 
 Maybe, as a business owner, you have one bank account where all the payments eventually go, but you still have no idea which channel brings you the most benefits. You still have no idea how to synchronize your stock or shipping information across all those channels. Oh, you got it right! You'll probably find out at the end of the month from the marketing team, right? But you're still not leveraging your business effectively because you have to manage all of that manually.
 
-![Omnichannel concept](/image/content/article/what-i-learned-about-omnichannel-as-a-backend-engineer/image-1-omnichannel.png)
+![Omnichannel concept](/image/content/article/what-i-learned-about-omnichannel-as-a-backend-engineer/image-1-omnichannel.jpeg)
 
 Unlike multichannel, omnichannel takes the concept I mentioned in the first paragraph a step further. The channels are integrated into a connected ecosystem. For example, at my previous workplace, I worked at **Jubelio**, a SaaS omnichannel platform that integrated various e-commerce platforms with several integrated products to support its core omnichannel system.
 
